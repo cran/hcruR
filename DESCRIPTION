@@ -1,7 +1,7 @@
 Package: hcruR
 Title: Estimate, Compare, and Visualize Healthcare Resource Utilization
         for Real-World Evidence
-Version: 1.0.0
+Version: 1.0.1
 Authors@R: 
     c(person("Maheshkumar", "Umbarkar", email = "maheshubr30@gmail.com", role = c("aut", "cre", "cph")),
       person("Safiuddin Shoeb", "Syed", email = "syed.safiuddin79@gmail.com", role = "ctb"))
@@ -26,9 +26,9 @@ Config/testthat/edition: 3
 Config/Needs/website: pkgdown
 URL: https://github.com/mumbarkar/hcruR
 NeedsCompilation: no
-Packaged: 2025-08-27 08:38:07 UTC; lenovo
+Packaged: 2026-08-29 18:53:09 UTC; lenovo
 Author: Maheshkumar Umbarkar [aut, cre, cph],
   Safiuddin Shoeb Syed [ctb]
 Maintainer: Maheshkumar Umbarkar <maheshubr30@gmail.com>
 Repository: CRAN
-Date/Publication: 2025-09-01 17:00:31 UTC
+Date/Publication: 2026-08-30 05:10:24 UTC
